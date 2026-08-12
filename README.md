@@ -115,24 +115,6 @@
 
 ---
 
-<h2>📊 Estadísticas de GitHub</h2>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight"
-    alt="GitHub Stats"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight"
-    alt="Top Languages"
-  />
-</p>
-
----
-
 <h2>🎯 Actualmente</h2>
 
 <ul>
